@@ -1,0 +1,6 @@
+{
+  "name": "Bienvenida a Río Gallegos",
+  "description": "Portal interactivo de bienvenida a Río Gallegos con paisajes del Parque Urbano y la Ría, galería de imágenes, frases patagónicas y mini-juegos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
